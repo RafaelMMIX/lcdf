@@ -196,13 +196,6 @@ a {
   margin: 1.1rem 0 1.25rem;
   color: #efe4f2;
 }
-.hero .tr {
-  margin-top: -0.5rem;
-}
-.hero .tr a {
-  color: var(--chair);
-  font-weight: 600;
-}
 .branch {
   display: block;
   width: 100%;
@@ -292,6 +285,29 @@ a {
 }
 .quick b {
   font-weight: 650;
+}
+.fut {
+  padding-top: clamp(2rem, 4vw, 3rem);
+}
+.futb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.1rem 2rem;
+  background: var(--verte);
+  border-radius: 10px;
+  padding: 1.5rem clamp(1.25rem, 3vw, 2.25rem);
+}
+.futb h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+}
+.futb p {
+  margin: 0.4rem 0 0;
+}
+.futb .btn {
+  font-size: 1.15rem;
+  padding: 0.9rem 1.6rem;
 }
 
 /* ---------- Mise en page des sections ---------- */
@@ -1008,6 +1024,10 @@ footer p {
   }
 }
 @media (max-width: 560px) {
+  .futb .btn {
+    width: 100%;
+    text-align: center;
+  }
   .day.long li,
   .lex div {
     grid-template-columns: 1fr;
