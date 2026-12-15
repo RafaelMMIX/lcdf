@@ -45,6 +45,13 @@ function activerOnglets() {
   afficher();
 }
 
+// Transforme 29.5 en "29 h 30"
+function enHeures(nombre) {
+  const heures = Math.floor(nombre);
+  const minutes = Math.round((nombre - heures) * 60);
+  return heures + " h" + (minutes > 0 ? " " + minutes : "");
+}
+
 // 3. Première générale : calcule les heures selon les spécialités cochées
 function activerSpecialites() {
   const cases = tous(".picker input");
@@ -52,6 +59,7 @@ function activerSpecialites() {
 
   const HEURES_COMMUNES = 16;
   const HEURES_PAR_SPECIALITE = 4;
+  const HEURES_MATHS = 1.5;
   const MAXIMUM = 3;
   const reste = ["trois spécialités", "deux spécialités", "une spécialité"];
 
@@ -63,12 +71,22 @@ function activerSpecialites() {
       c.disabled = nombre >= MAXIMUM && !c.checked;
     });
 
-    const total = HEURES_COMMUNES + HEURES_PAR_SPECIALITE * nombre;
-    document.querySelector("#tot").textContent = total + " h";
-    document.querySelector("#totmsg").textContent =
-      nombre === MAXIMUM
-        ? "de cours par semaine, hors option."
-        : "par semaine pour l’instant. Il reste " + reste[nombre] + " à choisir.";
+    let total = HEURES_COMMUNES + HEURES_PAR_SPECIALITE * nombre;
+    let message = "par semaine pour l’instant. Il reste " + reste[nombre] + " à choisir.";
+
+    if (nombre === MAXIMUM) {
+      message = "de cours par semaine, hors option.";
+
+      // Sans la spécialité maths, 1 h 30 de maths s'ajoute aux cours communs
+      const avecMaths = cases.some((c) => c.checked && c.value === "Mathématiques");
+      if (!avecMaths) {
+        total += HEURES_MATHS;
+        message = "de cours par semaine, dont 1 h 30 de maths obligatoire. Hors option.";
+      }
+    }
+
+    document.querySelector("#tot").textContent = enHeures(total);
+    document.querySelector("#totmsg").textContent = message;
   }
 
   cases.forEach((c) => c.addEventListener("change", calculer));

@@ -24,8 +24,8 @@ Télécharger le dossier et ouvrir `index.html` dans un navigateur. Il n'y a rie
 
 ## À faire
 
-- [ ] Corriger les heures de cours dans `formations.html`
-- [ ] Mettre à jour `mentions-legales.html` (chercher « À METTRE À JOUR »)
+- [ ] Faire confirmer les heures de cours par le lycée (`formations.html`)
+- [ ] Compléter les cookies dans `mentions-legales.html` si le lycée adopte le site
 - [ ] Ajouter les horaires des sonneries
 
 ## Avant toute mise en ligne
