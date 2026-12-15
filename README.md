@@ -13,11 +13,13 @@ Télécharger le dossier et ouvrir `index.html` dans un navigateur. Il n'y a rie
 | --- | --- |
 | `index.html` | Accueil |
 | `formations.html` | Cours et options par niveau |
+| `futurs-eleves.html` | Portes ouvertes, inscription et lexique |
 | `orientation.html` | Parcoursup et choix d'orientation |
 | `vie-au-lycee.html` | Cantine, internat, sport, musique |
 | `actualites.html` | Actualités, avec filtres |
 | `contact.html` | Contacts, direction et CPE |
 | `mentions-legales.html` | Mentions légales |
+| `404.html` | Page affichée quand un lien est cassé |
 | `css/style.css` | Couleurs et mise en page |
 | `js/script.js` | Menu, onglets, calcul des heures, filtres et dates |
 | `images/`, `fonts/` | Logos, photo et polices |
@@ -26,6 +28,7 @@ Télécharger le dossier et ouvrir `index.html` dans un navigateur. Il n'y a rie
 
 - [ ] Faire confirmer les heures de cours par le lycée (`formations.html`)
 - [ ] Compléter les cookies dans `mentions-legales.html` si le lycée adopte le site
+- [ ] Faire confirmer la date des portes ouvertes (20 mars 2027, d'après l'Onisep)
 - [ ] Ajouter les horaires des sonneries
 
 ## Avant toute mise en ligne
