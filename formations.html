@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!-- Maquette : empêche Google de référencer le site -->
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Formations, Lycée Claude de France (maquette)</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      document.documentElement.className = "js";
+    </script>
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <!-- En-tête : le même sur toutes les pages -->
+
+    <a class="skip" href="#main">Aller au contenu</a>
+    <div class="maq">
+      <p class="w">
+        Proposition de refonte, non officielle. Le vrai site du lycée est
+        <a href="https://lcdf.education/" target="_blank" rel="noopener">lcdf.education</a>.
+      </p>
+    </div>
+    <header class="top">
+      <div class="w">
+        <a class="brand" href="index.html"
+          ><img src="images/logo-lycee.png" alt="Lycée Claude de France, accueil" /><small>Romorantin-Lanthenay</small></a
+        >
+        <button class="mb" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav id="nav" aria-label="Menu principal">
+          <a href="index.html">Accueil</a><a href="formations.html" aria-current="page">Formations</a
+          ><a href="orientation.html">Orientation</a><a href="vie-au-lycee.html">Vie au lycée</a
+          ><a href="actualites.html">Actualités</a><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Contenu de la page -->
+    <main id="main">
+      <section class="ph">
+        <div class="w">
+          <h1>Formations</h1>
+          <p>Cours, options et nombre d’heures par semaine, niveau par niveau.</p>
+        </div>
+      </section>
+      <section class="sec">
+        <div class="w">
+          <p class="resa avert"><b>Heures à vérifier.</b> Les volumes horaires affichés ici vont être mis à jour.</p>
+          <nav class="tabs" aria-label="Niveaux">
+            <a href="formations.html#seconde" data-tab="seconde">Seconde</a
+            ><a href="formations.html#premiere-generale" data-tab="premiere-generale">Première générale</a
+            ><a href="formations.html#premiere-technologique" data-tab="premiere-technologique">Première technologique</a
+            ><a href="formations.html#terminale-generale" data-tab="terminale-generale">Terminale générale</a
+            ><a href="formations.html#terminale-technologique" data-tab="terminale-technologique">Terminale technologique</a
+            ><a href="formations.html#bts-sio" data-tab="bts-sio">BTS SIO</a>
+          </nav>
+          <article class="tab" data-panel="seconde">
+            <h2>Seconde</h2>
+            <p class="lead">26 h 30 de cours communs par semaine, puis une ou deux options au choix.</p>
+            <div class="two">
+              <div>
+                <h3>Cours communs</h3>
+                <ul class="hrs">
+                  <li><span>Langues vivantes 1 et 2</span><b>5 h 30</b><i style="width: 91.7%"></i></li>
+                  <li><span>Français</span><b>4 h</b><i style="width: 66.7%"></i></li>
+                  <li><span>Mathématiques</span><b>4 h</b><i style="width: 66.7%"></i></li>
+                  <li><span>Histoire-géographie</span><b>3 h</b><i style="width: 50%"></i></li>
+                  <li><span>Physique-chimie</span><b>3 h</b><i style="width: 50%"></i></li>
+                  <li><span>Éducation physique et sportive</span><b>2 h</b><i style="width: 33.3%"></i></li>
+                  <li><span>Sciences de la vie et de la Terre</span><b>1 h 30</b><i style="width: 25%"></i></li>
+                  <li><span>Sciences numériques et technologie</span><b>1 h 30</b><i style="width: 25%"></i></li>
+                  <li><span>Sciences économiques et sociales</span><b>1 h 30</b><i style="width: 25%"></i></li>
+                  <li><span>Enseignement moral et civique</span><b>0 h 30</b><i style="width: 8.3%"></i></li>
+                </ul>
+                <p class="small">LV1 anglais. LV2 allemand, espagnol ou portugais.</p>
+              </div>
+              <div>
+                <h3>Options générales</h3>
+                <ul class="plain">
+                  <li>LV3 portugais ou turc, 3 h</li>
+                  <li>Latin, 3 h</li>
+                  <li>Arts plastiques, 3 h, sur dérogation</li>
+                </ul>
+                <h3>Options technologiques</h3>
+                <ul class="plain">
+                  <li>Création et innovation technologiques, 1 h 30</li>
+                  <li>Sciences de l’ingénieur, 1 h 30</li>
+                  <li>Métiers de la santé, 1 h</li>
+                </ul>
+                <h3>Section européenne anglais</h3>
+                <p>
+                  Trois heures par semaine pendant trois ans : 2 h d’anglais et 1 h d’histoire-géographie en anglais. Admission
+                  sur dossier.
+                </p>
+                <h3>Besoin d’un coup de main</h3>
+                <p>
+                  Ateliers de français, « Devenir lycéen » et dispositif Tremplin pour la méthode, sur la base du volontariat.
+                </p>
+              </div>
+            </div>
+          </article>
+          <article class="tab" data-panel="premiere-generale">
+            <h2>Première générale</h2>
+            <p class="lead">16 h de cours communs et trois spécialités de 4 h.</p>
+            <fieldset class="picker">
+              <legend>Composez votre emploi du temps</legend>
+              <p>Choisissez trois spécialités, à 4 h chacune.</p>
+              <div class="chips">
+                <label><input type="checkbox" value="Mathématiques" /><span>Mathématiques</span></label
+                ><label><input type="checkbox" value="Physique-chimie" /><span>Physique-chimie</span></label
+                ><label
+                  ><input type="checkbox" value="Sciences de la vie et de la Terre" /><span
+                    >Sciences de la vie et de la Terre</span
+                  ></label
+                ><label
+                  ><input type="checkbox" value="Sciences économiques et sociales" /><span
+                    >Sciences économiques et sociales</span
+                  ></label
+                ><label
+                  ><input type="checkbox" value="Humanités, littérature et philosophie" /><span
+                    >Humanités, littérature et philosophie</span
+                  ></label
+                ><label
+                  ><input type="checkbox" value="Histoire-géographie, géopolitique et sciences politiques" /><span
+                    >Histoire-géographie, géopolitique et sciences politiques</span
+                  ></label
+                ><label
+                  ><input type="checkbox" value="Langues et littératures étrangères, anglais ou espagnol" /><span
+                    >Langues et littératures étrangères, anglais ou espagnol</span
+                  ></label
+                ><label
+                  ><input type="checkbox" value="Numérique et sciences informatiques" /><span
+                    >Numérique et sciences informatiques</span
+                  ></label
+                ><label><input type="checkbox" value="Arts plastiques" /><span>Arts plastiques</span></label
+                ><label
+                  ><input type="checkbox" value="Éducation physique, pratiques et culture sportives" /><span
+                    >Éducation physique, pratiques et culture sportives</span
+                  ></label
+                >
+              </div>
+              <p class="tot" aria-live="polite">
+                <b id="tot">16 h</b> <span id="totmsg">de cours communs par semaine. Il reste trois spécialités à choisir.</span>
+              </p>
+              <p class="small">Les combinaisons réellement ouvertes sont à vérifier auprès du secrétariat.</p>
+            </fieldset>
+            <div class="two">
+              <div>
+                <h3>Cours communs</h3>
+                <ul class="hrs">
+                  <li><span>Langues vivantes 1 et 2</span><b>4 h 30</b><i style="width: 75%"></i></li>
+                  <li><span>Français</span><b>4 h</b><i style="width: 66.7%"></i></li>
+                  <li><span>Histoire-géographie</span><b>3 h</b><i style="width: 50%"></i></li>
+                  <li><span>Enseignement scientifique</span><b>2 h</b><i style="width: 33.3%"></i></li>
+                  <li><span>Éducation physique et sportive</span><b>2 h</b><i style="width: 33.3%"></i></li>
+                  <li><span>Enseignement moral et civique</span><b>0 h 30</b><i style="width: 8.3%"></i></li>
+                </ul>
+              </div>
+              <div>
+                <h3>Une option possible</h3>
+                <ul class="plain">
+                  <li>LV3 portugais ou turc</li>
+                  <li>Latin</li>
+                  <li>Métiers de la santé</li>
+                </ul>
+                <h3>Section européenne anglais</h3>
+                <p>Pour les élèves déjà inscrits en seconde : 2 h d’anglais et 1 h d’histoire-géographie en anglais.</p>
+                <h3>Orientation</h3>
+                <p>54 h d’accompagnement personnalisé sur l’année.</p>
+              </div>
+            </div>
+          </article>
+          <article class="tab" data-panel="premiere-technologique">
+            <h2>Première technologique</h2>
+            <p class="lead">Trois séries au choix : STI2D, STMG et ST2S.</p>
+            <div class="three">
+              <div>
+                <h3>STI2D</h3>
+                <p>Industrie et développement durable</p>
+                <ul class="hrs">
+                  <li><span>Ingénierie et développement durable</span><b>9 h</b><i style="width: 90%"></i></li>
+                  <li><span>Physique-chimie et mathématiques</span><b>6 h</b><i style="width: 60%"></i></li>
+                  <li><span>Innovation technologique</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Français</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Mathématiques</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Langues vivantes 1 et 2</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Éducation physique et sportive</span><b>2 h</b><i style="width: 20%"></i></li>
+                  <li><span>Histoire-géographie</span><b>1 h 30</b><i style="width: 15%"></i></li>
+                  <li><span>Enseignement technologique en LV1</span><b>1 h</b><i style="width: 10%"></i></li>
+                  <li><span>Enseignement moral et civique</span><b>0 h 30</b><i style="width: 5%"></i></li>
+                </ul>
+                <p><b>32 h par semaine</b></p>
+              </div>
+              <div>
+                <h3>STMG</h3>
+                <p>Management et gestion</p>
+                <ul class="hrs">
+                  <li><span>Sciences de gestion et numérique</span><b>7 h</b><i style="width: 70%"></i></li>
+                  <li><span>Droit et économie</span><b>4 h</b><i style="width: 40%"></i></li>
+                  <li><span>Management</span><b>4 h</b><i style="width: 40%"></i></li>
+                  <li><span>Français</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Mathématiques</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Langues vivantes 1 et 2</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Éducation physique et sportive</span><b>2 h</b><i style="width: 20%"></i></li>
+                  <li><span>Histoire-géographie</span><b>1 h 30</b><i style="width: 15%"></i></li>
+                  <li><span>Enseignement technologique en LV1</span><b>1 h</b><i style="width: 10%"></i></li>
+                  <li><span>Enseignement moral et civique</span><b>0 h 30</b><i style="width: 5%"></i></li>
+                </ul>
+                <p><b>29 h par semaine</b></p>
+              </div>
+              <div>
+                <h3>ST2S</h3>
+                <p>Santé et social</p>
+                <ul class="hrs">
+                  <li><span>Sciences et techniques sanitaires et sociales</span><b>7 h</b><i style="width: 70%"></i></li>
+                  <li><span>Biologie et physiopathologie humaines</span><b>5 h</b><i style="width: 50%"></i></li>
+                  <li><span>Physique-chimie</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Français</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Mathématiques</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Langues vivantes 1 et 2</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Éducation physique et sportive</span><b>2 h</b><i style="width: 20%"></i></li>
+                  <li><span>Histoire-géographie</span><b>1 h 30</b><i style="width: 15%"></i></li>
+                  <li><span>Enseignement technologique en LV1</span><b>1 h</b><i style="width: 10%"></i></li>
+                  <li><span>Enseignement moral et civique</span><b>0 h 30</b><i style="width: 5%"></i></li>
+                </ul>
+                <p><b>29 h par semaine</b></p>
+              </div>
+            </div>
+            <h3>Options, si elles ont été suivies l’année précédente</h3>
+            <ul class="plain">
+              <li>LV3 portugais ou turc, 3 h</li>
+              <li>Langues et cultures de l’Antiquité (latin), 3 h</li>
+              <li>Métiers de la santé, 1 h</li>
+            </ul>
+          </article>
+          <article class="tab" data-panel="terminale-generale">
+            <h2>Terminale générale</h2>
+            <p class="lead">
+              15 h 30 de cours communs et deux spécialités de 6 h, gardées parmi les trois de première. Soit 27 h 30 par semaine,
+              hors option.
+            </p>
+            <div class="two">
+              <div>
+                <h3>Cours communs</h3>
+                <ul class="hrs">
+                  <li><span>Philosophie</span><b>4 h</b><i style="width: 66.7%"></i></li>
+                  <li><span>Langues vivantes 1 et 2</span><b>4 h</b><i style="width: 66.7%"></i></li>
+                  <li><span>Histoire-géographie</span><b>3 h</b><i style="width: 50%"></i></li>
+                  <li><span>Enseignement scientifique</span><b>2 h</b><i style="width: 33.3%"></i></li>
+                  <li><span>Éducation physique et sportive</span><b>2 h</b><i style="width: 33.3%"></i></li>
+                  <li><span>Enseignement moral et civique</span><b>0 h 30</b><i style="width: 8.3%"></i></li>
+                </ul>
+                <h3>Spécialités</h3>
+                <ul class="plain">
+                  <li>Mathématiques</li>
+                  <li>Physique-chimie</li>
+                  <li>Sciences de la vie et de la Terre</li>
+                  <li>Sciences économiques et sociales</li>
+                  <li>Humanités, littérature et philosophie</li>
+                  <li>Histoire-géographie, géopolitique et sciences politiques</li>
+                  <li>Langues et littératures étrangères, anglais ou espagnol</li>
+                  <li>Numérique et sciences informatiques</li>
+                  <li>Arts plastiques</li>
+                  <li>Éducation physique, pratiques et culture sportives</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Première option possible, 3 h</h3>
+                <ul class="plain">
+                  <li>Mathématiques complémentaires, sans la spécialité maths</li>
+                  <li>Mathématiques expertes, avec la spécialité maths</li>
+                  <li>Droit et grands enjeux du monde contemporain</li>
+                </ul>
+                <h3>Seconde option possible</h3>
+                <ul class="plain">
+                  <li>LV3 portugais ou turc, 3 h</li>
+                  <li>Langues et cultures de l’Antiquité (latin), 3 h</li>
+                  <li>Métiers de la santé, 1 h</li>
+                </ul>
+                <h3>Section européenne anglais</h3>
+                <p>Pour les élèves déjà inscrits : 2 h d’anglais et 1 h d’histoire-géographie en anglais.</p>
+                <h3>Orientation</h3>
+                <p>54 h d’accompagnement personnalisé sur l’année.</p>
+              </div>
+            </div>
+          </article>
+          <article class="tab" data-panel="terminale-technologique">
+            <h2>Terminale technologique</h2>
+            <p class="lead">
+              Deux séries : STI2D, tournée vers l’industrie et le développement durable, et STMG, tournée vers le management et la
+              gestion.
+            </p>
+            <div class="two">
+              <div>
+                <h3>STI2D</h3>
+                <ul class="hrs">
+                  <li><span>Ingénierie et développement durable</span><b>9 h</b><i style="width: 90%"></i></li>
+                  <li><span>Mathématiques</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Langues vivantes 1 et 2</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Philosophie</span><b>2 h</b><i style="width: 20%"></i></li>
+                  <li><span>Éducation physique et sportive</span><b>2 h</b><i style="width: 20%"></i></li>
+                  <li><span>Histoire-géographie</span><b>1 h 30</b><i style="width: 15%"></i></li>
+                  <li><span>Enseignement technologique en LV1</span><b>1 h</b><i style="width: 10%"></i></li>
+                  <li><span>Enseignement moral et civique</span><b>0 h 30</b><i style="width: 5%"></i></li>
+                </ul>
+                <h4>Enseignements spécifiques</h4>
+                <ul class="plain">
+                  <li>Physique-chimie et mathématiques, 6 h</li>
+                  <li>Innovation et éco-conception, 3 h</li>
+                  <li>Système d’information et numérique, 3 h</li>
+                </ul>
+              </div>
+              <div>
+                <h3>STMG</h3>
+                <ul class="hrs">
+                  <li><span>Droit et économie</span><b>6 h</b><i style="width: 60%"></i></li>
+                  <li><span>Management, gestion et numérique</span><b>6 h</b><i style="width: 60%"></i></li>
+                  <li><span>Mathématiques</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Langues vivantes 1 et 2</span><b>3 h</b><i style="width: 30%"></i></li>
+                  <li><span>Philosophie</span><b>2 h</b><i style="width: 20%"></i></li>
+                  <li><span>Éducation physique et sportive</span><b>2 h</b><i style="width: 20%"></i></li>
+                  <li><span>Histoire-géographie</span><b>1 h 30</b><i style="width: 15%"></i></li>
+                  <li><span>Enseignement technologique en LV1</span><b>1 h</b><i style="width: 10%"></i></li>
+                  <li><span>Enseignement moral et civique</span><b>0 h 30</b><i style="width: 5%"></i></li>
+                </ul>
+                <h4>Enseignement spécifique, un au choix</h4>
+                <ul class="plain">
+                  <li>Gestion et finance, 4 h</li>
+                  <li>Mercatique, 4 h</li>
+                  <li>Ressources humaines et communication, 4 h</li>
+                </ul>
+              </div>
+            </div>
+            <h3>Options, si elles ont été suivies l’année précédente</h3>
+            <ul class="plain">
+              <li>LV3 portugais ou turc, 3 h</li>
+              <li>Langues et cultures de l’Antiquité (latin), 3 h</li>
+              <li>Métiers de la santé, 1 h</li>
+            </ul>
+          </article>
+          <article class="tab" data-panel="bts-sio">
+            <h2>BTS SIO</h2>
+            <p class="lead">
+              Services informatiques aux organisations, spécialité SLAM : solutions logicielles et applications métiers. Deux ans
+              après le bac, dont dix semaines de stage.
+            </p>
+            <div class="tw">
+              <table>
+                <caption>
+                  Heures de cours par semaine
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Matière</th>
+                    <th scope="col">1re année, semestre 1</th>
+                    <th scope="col">1re année, semestre 2</th>
+                    <th scope="col">2e année</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Culture générale et expression</th>
+                    <td>3 h</td>
+                    <td>3 h</td>
+                    <td>2 h</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Anglais</th>
+                    <td>3 h</td>
+                    <td>3 h</td>
+                    <td>2 h</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Mathématiques pour l’informatique</th>
+                    <td>3 h</td>
+                    <td>3 h</td>
+                    <td>3 h</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Mathématiques approfondies</th>
+                    <td>2 h</td>
+                    <td>2 h</td>
+                    <td>2 h</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Analyse économique, managériale et juridique</th>
+                    <td>5 h</td>
+                    <td>5 h</td>
+                    <td>5 h</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Support et services informatiques</th>
+                    <td>10 h</td>
+                    <td>4 h</td>
+                    <td>2 h</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Spécialité SLAM</th>
+                    <td>–</td>
+                    <td>8 h</td>
+                    <td>9 h</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Cybersécurité</th>
+                    <td>4 h</td>
+                    <td>4 h</td>
+                    <td>4 h</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Projets encadrés</th>
+                    <td>4 h</td>
+                    <td>4 h</td>
+                    <td>4 h</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <th scope="row">Total</th>
+                    <td>34 h</td>
+                    <td>36 h</td>
+                    <td>33 h</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+            <p class="small">S’y ajoutent 4 h de travail en autonomie au laboratoire informatique.</p>
+            <h3>Les stages</h3>
+            <p>Cinq semaines à la fin de la première année, puis cinq semaines au début de la deuxième.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page : le même sur toutes les pages -->
+
+    <section class="inst" aria-label="Lycée et institutions">
+      <div class="w">
+        <a href="index.html"><img src="images/logo-lycee.png" alt="Lycée Claude de France, accueil" /></a>
+        <a href="https://www.education.gouv.fr" target="_blank" rel="noopener"
+          ><img src="images/logo-education-nationale.png" alt="Ministère de l’Éducation nationale"
+        /></a>
+        <a href="https://www.ac-orleans-tours.fr" target="_blank" rel="noopener"
+          ><img src="images/logo-republique-francaise.png" alt="République française, académie d’Orléans-Tours"
+        /></a>
+        <a href="https://www.centre-valdeloire.fr" target="_blank" rel="noopener"
+          ><img src="images/logo-region.png" alt="Région Centre-Val de Loire"
+        /></a>
+      </div>
+    </section>
+    <footer>
+      <div class="w">
+        <p>Lycée Claude de France<br />9 avenue de Paris, 41200 Romorantin-Lanthenay</p>
+        <p><a href="tel:+33236889820">02 36 88 98 20</a><br /><a href="mentions-legales.html">Mentions légales</a></p>
+        <p>Maquette non officielle,<br />décembre 2026</p>
+      </div>
+    </footer>
+  </body>
+</html>

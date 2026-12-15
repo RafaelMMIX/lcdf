@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!-- Maquette : empêche Google de référencer le site -->
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Actualités, Lycée Claude de France (maquette)</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      document.documentElement.className = "js";
+    </script>
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <!-- En-tête : le même sur toutes les pages -->
+
+    <a class="skip" href="#main">Aller au contenu</a>
+    <div class="maq">
+      <p class="w">
+        Proposition de refonte, non officielle. Le vrai site du lycée est
+        <a href="https://lcdf.education/" target="_blank" rel="noopener">lcdf.education</a>.
+      </p>
+    </div>
+    <header class="top">
+      <div class="w">
+        <a class="brand" href="index.html"
+          ><img src="images/logo-lycee.png" alt="Lycée Claude de France, accueil" /><small>Romorantin-Lanthenay</small></a
+        >
+        <button class="mb" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav id="nav" aria-label="Menu principal">
+          <a href="index.html">Accueil</a><a href="formations.html">Formations</a><a href="orientation.html">Orientation</a
+          ><a href="vie-au-lycee.html">Vie au lycée</a><a href="actualites.html" aria-current="page">Actualités</a
+          ><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Contenu de la page -->
+    <main id="main">
+      <section class="ph">
+        <div class="w">
+          <h1>Actualités</h1>
+          <p>Les articles s’ouvrent sur le site actuel du lycée.</p>
+        </div>
+      </section>
+      <section class="sec">
+        <div class="w">
+          <div class="filt" role="group" aria-label="Filtrer par thème">
+            <button value="tout" aria-pressed="true">Tout</button><button value="pratique" aria-pressed="false">Pratique</button
+            ><button value="sante" aria-pressed="false">Santé</button
+            ><button value="orientation" aria-pressed="false">Orientation</button
+            ><button value="culture" aria-pressed="false">Culture</button>
+          </div>
+          <ul class="news">
+            <li data-c="pratique">
+              <a href="https://lcdf.education/menus/" target="_blank" rel="noopener"
+                ><span class="nt">Menus de la semaine</span><span class="nd">Pratique, 14 décembre 2026</span></a
+              >
+            </li>
+            <li data-c="sante">
+              <a href="https://lcdf.education/prevention-routiere-mardi-24-novembre-2026/" target="_blank" rel="noopener"
+                ><span class="nt">Prévention routière, mardi 24 novembre</span><span class="nd">Santé, 12 novembre 2026</span></a
+              >
+            </li>
+            <li data-c="sante">
+              <a href="https://lcdf.education/sante-sexuelle-mardi-1er-decembre-2026/" target="_blank" rel="noopener"
+                ><span class="nt">Santé sexuelle, mardi 1er décembre</span><span class="nd">Santé, 10 novembre 2026</span></a
+              >
+            </li>
+            <li data-c="sante">
+              <a href="https://lcdf.education/journee-sante-prevention-vendredi-27-novembre/" target="_blank" rel="noopener"
+                ><span class="nt">Journée santé et prévention, vendredi 27 novembre</span
+                ><span class="nd">Santé, 10 novembre 2026</span></a
+              >
+            </li>
+            <li data-c="sante">
+              <a href="https://lcdf.education/mois-sans-tabac-jeudi-19-novembre-2026/" target="_blank" rel="noopener"
+                ><span class="nt">Mois sans tabac, jeudi 19 novembre</span><span class="nd">Santé, 10 novembre 2026</span></a
+              >
+            </li>
+            <li data-c="orientation">
+              <a href="https://lcdf.education/diaporama-1ere-technologique/" target="_blank" rel="noopener"
+                ><span class="nt">Première technologique : le diaporama de la réunion</span
+                ><span class="nd">Orientation, 5 novembre 2026</span></a
+              >
+            </li>
+            <li data-c="orientation">
+              <a href="https://lcdf.education/diaporama-1ere-generale/" target="_blank" rel="noopener"
+                ><span class="nt">Première générale : le diaporama de la réunion</span
+                ><span class="nd">Orientation, 5 novembre 2026</span></a
+              >
+            </li>
+            <li data-c="culture">
+              <a href="https://lcdf.education/conference-ia-jeudi-12-novembre-2026/" target="_blank" rel="noopener"
+                ><span class="nt">Conférence sur la confiance à l’ère de l’IA, jeudi 12 novembre</span
+                ><span class="nd">Culture, 14 octobre 2026</span></a
+              >
+            </li>
+            <li data-c="pratique">
+              <a href="https://lcdf.education/rentree-2026/" target="_blank" rel="noopener"
+                ><span class="nt">Le programme de la rentrée 2026</span><span class="nd">Pratique, 20 août 2026</span></a
+              >
+            </li>
+            <li data-c="culture">
+              <a href="https://lcdf.education/exposition/" target="_blank" rel="noopener"
+                ><span class="nt">Exposition des terminales, spécialité arts plastiques</span
+                ><span class="nd">Culture, 25 juin 2026</span></a
+              >
+            </li>
+            <li data-c="culture">
+              <a href="https://lcdf.education/encore-du-theatre-en-espagnol/" target="_blank" rel="noopener"
+                ><span class="nt">Encore du théâtre, en espagnol</span><span class="nd">Culture, 13 mai 2026</span></a
+              >
+            </li>
+            <li data-c="orientation">
+              <a
+                href="https://lcdf.education/journee-portes-ouvertes-samedi-14-mars-2026-de-9h00-a-13h00/"
+                target="_blank"
+                rel="noopener"
+                ><span class="nt">Journée portes ouvertes du samedi 14 mars</span
+                ><span class="nd">Orientation, 27 janvier 2026</span></a
+              >
+            </li>
+            <li data-c="orientation">
+              <a href="https://lcdf.education/calendrier-parcoursup-2025-2026-2/" target="_blank" rel="noopener"
+                ><span class="nt">Calendrier Parcoursup 2025-2026</span><span class="nd">Orientation, 15 janvier 2026</span></a
+              >
+            </li>
+          </ul>
+          <a href="https://lcdf.education/?page_id=1891" target="_blank" rel="noopener">Articles plus anciens</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page : le même sur toutes les pages -->
+
+    <section class="inst" aria-label="Lycée et institutions">
+      <div class="w">
+        <a href="index.html"><img src="images/logo-lycee.png" alt="Lycée Claude de France, accueil" /></a>
+        <a href="https://www.education.gouv.fr" target="_blank" rel="noopener"
+          ><img src="images/logo-education-nationale.png" alt="Ministère de l’Éducation nationale"
+        /></a>
+        <a href="https://www.ac-orleans-tours.fr" target="_blank" rel="noopener"
+          ><img src="images/logo-republique-francaise.png" alt="République française, académie d’Orléans-Tours"
+        /></a>
+        <a href="https://www.centre-valdeloire.fr" target="_blank" rel="noopener"
+          ><img src="images/logo-region.png" alt="Région Centre-Val de Loire"
+        /></a>
+      </div>
+    </section>
+    <footer>
+      <div class="w">
+        <p>Lycée Claude de France<br />9 avenue de Paris, 41200 Romorantin-Lanthenay</p>
+        <p><a href="tel:+33236889820">02 36 88 98 20</a><br /><a href="mentions-legales.html">Mentions légales</a></p>
+        <p>Maquette non officielle,<br />décembre 2026</p>
+      </div>
+    </footer>
+  </body>
+</html>
