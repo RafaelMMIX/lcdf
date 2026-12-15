@@ -22,6 +22,7 @@ Télécharger le dossier et ouvrir `index.html` dans un navigateur. Il n'y a rie
 | `404.html` | Page affichée quand un lien est cassé |
 | `css/style.css` | Couleurs et mise en page |
 | `js/script.js` | Menu, onglets, calcul des heures, filtres et dates |
+| `js/trajets.js` | Recherche de car ou de train par commune |
 | `images/`, `fonts/` | Logos, photo et polices |
 
 ## À faire

@@ -674,6 +674,46 @@ tfoot * {
 .lex dd {
   margin: 0;
 }
+.rech label {
+  display: block;
+  font-weight: 650;
+  margin-bottom: 0.4rem;
+}
+.rech input {
+  width: 100%;
+  max-width: 30rem;
+  min-height: 52px;
+  padding: 0.6rem 1rem;
+  font:
+    500 1.1rem Figtree,
+    sans-serif;
+  color: var(--encre);
+  background: #fff;
+  border: 2px solid var(--prune);
+  border-radius: 8px;
+}
+.rech input::placeholder {
+  color: var(--gris);
+}
+#trajets {
+  margin-top: 1rem;
+}
+.trajet {
+  background: var(--pale);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.75rem;
+}
+.trajet h4 {
+  margin: 0 0 0.4rem;
+  font-size: 1.2rem;
+}
+.trajet p {
+  margin: 0 0 0.6rem;
+}
+.trajet p:last-child {
+  margin: 0;
+}
 .price {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
