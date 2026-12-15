@@ -13,7 +13,7 @@ Télécharger le dossier et ouvrir `index.html` dans un navigateur. Il n'y a rie
 | --- | --- |
 | `index.html` | Accueil |
 | `formations.html` | Cours et options par niveau |
-| `futurs-eleves.html` | Portes ouvertes, inscription et lexique |
+| `futurs-eleves.html` | Portes ouvertes, inscription, transports et lexique |
 | `orientation.html` | Parcoursup et choix d'orientation |
 | `vie-au-lycee.html` | Cantine, internat, sport, musique |
 | `actualites.html` | Actualités, avec filtres |
