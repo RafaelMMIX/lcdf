@@ -659,7 +659,7 @@ tfoot * {
   grid-template-columns: 9.5rem 1fr;
 }
 .lex {
-  margin: 0;
+  margin: 0 0 0.8rem;
 }
 .lex div {
   display: grid;
@@ -713,6 +713,38 @@ tfoot * {
 }
 .trajet p:last-child {
   margin: 0;
+}
+.ann {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ann li {
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--trait);
+}
+.ann li:first-child {
+  border: 0;
+}
+.ann h3 {
+  margin: 0.45rem 0 0.3rem;
+}
+.ann p {
+  margin: 0;
+}
+.tag {
+  display: inline-block;
+  background: var(--pale);
+  border-radius: 4px;
+  padding: 0.1rem 0.55rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.prix b {
+  font:
+    700 2.2rem/1 Bricolage,
+    sans-serif;
+  margin-right: 0.3rem;
 }
 .price {
   display: grid;

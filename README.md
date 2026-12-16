@@ -16,6 +16,7 @@ Télécharger le dossier et ouvrir `index.html` dans un navigateur. Il n'y a rie
 | `futurs-eleves.html` | Portes ouvertes, inscription, transports et lexique |
 | `orientation.html` | Parcoursup et choix d'orientation |
 | `vie-au-lycee.html` | Cantine, internat, sport, musique |
+| `mdl.html` | Maison des lycéens : annonces, clubs, adhésion |
 | `actualites.html` | Actualités, avec filtres |
 | `contact.html` | Contacts, direction et CPE |
 | `mentions-legales.html` | Mentions légales |
