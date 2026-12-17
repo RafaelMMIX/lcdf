@@ -24,7 +24,7 @@ Télécharger le dossier et ouvrir `index.html` dans un navigateur. Il n'y a rie
 | `css/style.css` | Couleurs et mise en page |
 | `js/script.js` | Menu, onglets, calcul des heures, filtres et dates |
 | `js/trajets.js` | Recherche de car ou de train par commune |
-| `images/`, `fonts/` | Logos, photo et polices |
+| `images/`, `fonts/` | Logos et polices |
 
 ## À faire
 
@@ -35,4 +35,4 @@ Télécharger le dossier et ouvrir `index.html` dans un navigateur. Il n'y a rie
 
 ## Avant toute mise en ligne
 
-Il faut l'accord du lycée. Les logos et la photo de la direction appartiennent à leurs propriétaires.
+Il faut l'accord du lycée. Les logos appartiennent à leurs propriétaires.

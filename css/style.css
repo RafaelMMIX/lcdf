@@ -924,24 +924,6 @@ footer p {
 .dirn {
   background: var(--pale);
 }
-.dirn .split {
-  grid-template-columns: minmax(0, 474px) 1fr;
-  align-items: center;
-}
-.dirn figure {
-  margin: 0;
-}
-.dirn img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
-}
-.dirn figcaption {
-  font-size: 0.95rem;
-  color: var(--gris);
-  margin-top: 0.5rem;
-}
 .dirn dl {
   margin: 1.2rem 0;
 }
@@ -1051,9 +1033,6 @@ footer p {
   }
   .quick li:first-child {
     grid-column: 1/-1;
-  }
-  .dirn .split {
-    grid-template-columns: 1fr;
   }
   .inst .w {
     justify-content: center;
