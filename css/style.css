@@ -1013,6 +1013,10 @@ footer p {
 .bv-x:hover {
   background: var(--pale);
 }
+.small-list li {
+  margin: 0.1rem 0;
+  font-size: 0.97rem;
+}
 .maq-l {
   font-weight: 700;
   margin-left: 0.3rem;
