@@ -17,6 +17,9 @@
   });
   d.querySelector(".bv-x").onclick = fermer;
   d.querySelector(".bv-ok").onclick = fermer;
+  [].forEach.call(d.querySelectorAll('a[href^="#"]'), function (a) {
+    a.addEventListener("click", fermer);
+  });
   d.addEventListener("click", function (e) {
     if (e.target === d) fermer();
   });

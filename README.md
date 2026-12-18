@@ -19,6 +19,7 @@ Télécharger le dossier et ouvrir `index.html` dans un navigateur. Il n'y a rie
 | `mdl.html` | Maison des lycéens : annonces, clubs, adhésion |
 | `actualites.html` | Actualités, avec filtres |
 | `contact.html` | Contacts, direction et CPE |
+| `pourquoi.html` | Pourquoi un nouveau site (hors site final) |
 | `mentions-legales.html` | Mentions légales |
 | `404.html` | Page affichée quand un lien est cassé |
 | `css/style.css` | Couleurs et mise en page |
