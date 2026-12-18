@@ -1,6 +1,6 @@
 # Refonte du site du lycée Claude de France
 
-Maquette **non officielle** réalisée par Rafael, avec l'aide de Claude.
+Maquette **non officielle** réalisée par [Rafael](https://rflh.fr), avec l'aide de Claude.
 Le vrai site du lycée est [lcdf.education](https://lcdf.education/).
 
 ## Lancer le site
